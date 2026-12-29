@@ -170,7 +170,7 @@ img{display:block;max-width:100%}
   padding:.55rem 1.15rem;border-radius:999px;transition:transform .3s,box-shadow .3s;
 }
 .topbar nav a:last-child:hover{color:var(--ink);transform:translateY(-1px);box-shadow:0 8px 24px rgba(201,163,92,.35)}
-@media(max-width:640px){.topbar nav a:not(:last-child){display:none}}
+@media(max-width:640px){.topbar nav a[href^="#"]{display:none}.topbar nav{gap:.9rem}}
 
 /* ---------- hero ---------- */
 .hero{position:relative;padding:clamp(3.5rem,9vh,6.5rem) 0 clamp(3rem,7vh,5rem)}
